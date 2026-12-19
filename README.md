@@ -1,6 +1,6 @@
 Hi, I am Natalie
 
-Clinical psychologist who fell in love with ML and Math. My journey into ML started with quantitative research in finance, but eventually brought me full circle to AI safety. I now focus on the intersection of model introspection, internal representations and alignment, combining empirical research with a psychological perspective.
+Clinical psychologist who fell in love with ML and Math. My transition started with quantitative research in finance, but eventually brought me full circle to AI safety. I now focus on the intersection of model introspection, internal representations and alignment, combining empirical research with a psychological perspective.
 
 <br>
 <br>
