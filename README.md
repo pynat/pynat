@@ -13,10 +13,9 @@ Clinical psychologist who fell in love with ML and Math. My transition started w
 <br>
          
 **What I bring from Psychology:**
-* crisis work with 100+ clients: self-reports and when they diverge from behaviour or underlying state
-* experience with defended beliefs, how self-concepts resist, revise, or adapt
-* worked with high-risk cases, deception, conflicting or incomplete information
-* staying curious as well as critical with given information
+* Clinical assessment: crisis work with 100+ clients, high-risk cases, differential diagnostics
+* Multi-level analysis on complexity: self-reports, behaviour, underlying states, conflicting processes
+* Staying curious as well as critical with given information
 <br>
 
 
