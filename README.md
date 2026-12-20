@@ -13,12 +13,11 @@ Clinical psychologist who fell in love with ML and Math. My transition started w
 <br>
          
 **What I bring from Psychology:**
-* Certain understanding of human decision making
-* Contextual & transfer thinking, multi-level analysis on complexity
-* Hypothesis testing: verification and falsification
-* Risk assessment, structuring, diagnostics, working with uncertainty
-* Creative problem solving
-* Staying curious as well as critical with given information
+* crisis work with 100+ clients 
+* assessing people whose self-reports diverge from their behaviour and underlying state
+* experience with defended beliefs, how self-concepts resist, revise, or adapt
+* worked with high-risk cases, deception, conflicting or incomplete information
+* staying curious as well as critical with given information
 <br>
 
 
