@@ -13,8 +13,8 @@ Clinical psychologist who fell in love with ML and Math. My transition started w
 <br>
          
 **What I bring from Psychology:**
-* Clinical assessment: crisis work with 100+ clients, high-risk cases, differential diagnostics
-* Multi-level analysis on complexity: self-reports, behaviour, underlying states, conflicting processes
+* Clinical assessment: crisis work with 100+ clients, high-risk cases, diagnostics
+* Multi-level analysis on complexity: self-reports, behaviour, underlying states, conflicting processes, deception, decision-making"
 * Staying curious as well as critical with given information
 <br>
 
